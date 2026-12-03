@@ -1090,6 +1090,8 @@
 
 [ROS on Windows 10](https://ms-iot.github.io/ROSOnWindows/)
 
+[BotsTest](https://botstest.com/) offers a [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) for building and testing a small package, then documenting how to run it.
+
 [Windows ML ROS Node](https://ms-iot.github.io/ROSOnWindows/ROSAtMS/WinML.html)
 
 [Azure VM templates to bootstrap ROS and ROS 2 environments](https://ms-iot.github.io/ROSOnWindows/ROSAtMS/AzureVM.html)
